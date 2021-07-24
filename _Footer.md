@@ -1,3 +1,7 @@
 # Legal-Doc-Processing
 
-## Contribuing
+
+
+contribute : 
+
+changelog : 
