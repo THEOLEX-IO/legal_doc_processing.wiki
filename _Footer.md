@@ -15,17 +15,5 @@
   <tr>
     <td>Changelog</td>
     <td><a href=https://github.com/THEOLEX-IO/legal_doc_processing/wiki/contribute>Changelog page </a></td>
-
   </tr>
 </table>
-
-<td>
-
-</td>
-
-# Contribution : 
-
-
-[contribute](https://github.com/THEOLEX-IO/legal_doc_processing/wiki/contribute)
-
-changelog : [changelog](https://github.com/THEOLEX-IO/legal_doc_processing/wiki/changelog)
